@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+html { scrollbar-width: thin; scrollbar-color: #cbd5e1 #f7f9fb; }
+.app-scroll { scrollbar-width: thin; scrollbar-color: #cbd5e1 transparent; }
+
+body { background: #f7f9fb; color: #0a0b0d; }
